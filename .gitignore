@@ -219,4 +219,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
+# Local runtime state (generated Markdown outputs are tracked)
+data/*.db
+data/evaluation/evaluation_report.md

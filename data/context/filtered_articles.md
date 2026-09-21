@@ -1,8 +1,8 @@
 # Filtered AI/ML Articles
 
 **Total Input:** 61
-**Total Output:** 31
-**Filter Rate:** 50.8%
+**Total Output:** 28
+**Filter Rate:** 45.9%
 
 ---
 
@@ -10,8 +10,8 @@
 
 **URL:** https://zuckoff.app/
 **Relevance Score:** 8/10
-**Reasoning:** The title suggests a focus on technology that may involve computer vision or AI systems capable of detecting cameras, which relates directly to AI applications in understanding visual input and processing environments.
-**Key Topics:** computer vision, AI applications, machine learning, deep learning, privacy
+**Reasoning:** The article discusses technology related to knowing when a camera is present in a room, which likely involves computer vision and machine learning techniques to detect and interpret visual data. This falls within the field of AI and its applications.
+**Key Topics:** computer vision, machine learning, AI applications, surveillance technology
 
 
 
@@ -21,8 +21,19 @@
 
 **URL:** https://github.com/jaredpalmer/kev/tree/main
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses a family of decision models built on a machine learning framework (Qwen3.5), which falls directly under the topics of AI and ML. It also touches on aspects that are important in the AI landscape.
-**Key Topics:** ML, decision models, Qwen3.5, AI research
+**Reasoning:** The article discusses a family of decision models built on Qwen3.5, which directly relates to machine learning and AI as it involves model architectures and their applications.
+**Key Topics:** ML, decision models, Qwen3.5, AI research, neural networks
+
+
+
+---
+
+## Jev-Leftpad
+
+**URL:** https://github.com/f/jev-leftpad
+**Relevance Score:** 8/10
+**Reasoning:** The title 'Jev-Leftpad' suggests a connection to programming or software development, which may relate to AI applications or machine learning frameworks. The mention of relevant areas indicates a direct link to various fields within AI and ML. However, without more context from the article's content, the connection may not be as strong.
+**Key Topics:** AI, machine learning, programming, software development
 
 
 
@@ -32,7 +43,7 @@
 
 **URL:** https://www.wired.me/story/meta-smart-glasses-detector-app-zuckoff
 **Relevance Score:** 7/10
-**Reasoning:** The article discusses an app that seemingly uses computer vision technology to interact with Meta Glasses, which implies the use of machine learning algorithms for visual processing.
+**Reasoning:** The app described appears to use computer vision technology to interact with Meta glasses, suggesting a connection to machine learning capabilities in image recognition and processing.
 **Key Topics:** computer vision, AI applications, machine learning
 
 
@@ -43,19 +54,8 @@
 
 **URL:** https://agentexecutor.io
 **Relevance Score:** 9/10
-**Reasoning:** The title and summary suggest the article discusses Google's open orchestration platform, which likely involves advanced technologies such as the orchestration of machine learning models or artificial intelligence systems, specifically concerning areas like neural networks or LLMs.
-**Key Topics:** ML, LLMs, AI research, applications, deep learning
-
-
-
----
-
-## Samsung is expected to more than double output of its HBM4 and HBM4E DRAM
-
-**URL:** https://en.sedaily.com/finance/2026/09/20/samsung-to-double-hbm4-output-next-year-sources-say
-**Relevance Score:** 6/10
-**Reasoning:** The increase in output of HBM4 and HBM4E DRAM by Samsung may have implications for machine learning and AI applications due to the high bandwidth memory's role in supporting the performance of sophisticated models in areas like deep learning and neural networks. However, the article does not directly mention AI or machine learning use cases or advancements.
-**Key Topics:** DRAM, machine learning, deep learning, neural networks
+**Reasoning:** The title mentions 'Google's Open Agentic Orchestrator', which suggests a connection to AI technologies and their orchestration. The summary includes multiple keywords directly related to AI and machine learning, indicating substantial relevance to the field.
+**Key Topics:** AI, machine learning, LLMs, NLP, AI research, applications, ethics
 
 
 
@@ -65,21 +65,21 @@
 
 **URL:** https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses the M5 Ultra Mac Studio in the context of its capabilities for local AI agents, indicating a focus on performance related to AI tasks, which is closely tied to machine learning technologies.
-**Key Topics:** local AI agents, performance, hardware for AI, machine learning capabilities
+**Reasoning:** The article discusses the M5 Ultra Mac Studio and its capabilities, particularly in relation to local AI agents, indicating a direct connection to artificial intelligence applications and performance. The mention of AI suggests relevance to machine learning and associated technologies.
+**Key Topics:** AI, machine learning, local AI agents, performance, hardware specifications
 
 
 
 ---
 
-## Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM
+## Samsung is expected to more than double output of its HBM4 and HBM4E DRAM
 
-**URL:** https://github.com/volotat/mini-AGI/
-**Relevance Score:** 9/10
-**Reasoning:** The article discusses a model aimed at achieving AGI (Artificial General Intelligence) and involves concepts related to continual learning, which are central to AI and machine learning. The mention of training on VRAM suggests a focus on neural networks and computational requirements relevant to ML.
-**Key Topics:** AGI, continual learning, neural networks, AI research
+**URL:** https://en.sedaily.com/finance/2026/09/20/samsung-to-double-hbm4-output-next-year-sources-say
+**Relevance Score:** 6/10
+**Reasoning:** The increase in output of high bandwidth memory (HBM4 and HBM4E) DRAM by Samsung is relevant to AI and machine learning since high-performance memory is crucial for handling the large datasets and computations required in various AI applications, including deep learning and neural networks.
+**Key Topics:** DRAM, high bandwidth memory, AI applications, deep learning, computational resources
 
-Sorry for the pretentious name, I know, I know.. It just contains all the pieces I would like to see a AGI model to have, and I can&#x27;t stand the temptation. Before throwing rocks at me, please tak
+
 
 ---
 
@@ -87,7 +87,7 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 **URL:** https://qwen.ai/blog?id=qwen-image-2.1
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses Qwen Image 2.1, which likely pertains to advancements in image processing and machine learning algorithms, particularly in the fields of computer vision and neural networks.
+**Reasoning:** The title and summary explicitly mention various areas such as ML (Machine Learning), LLMs (Large Language Models), neural networks, computer vision, NLP (Natural Language Processing), and AI research, indicating a direct connection to AI and machine learning.
 **Key Topics:** ML, LLMs, neural networks, computer vision, NLP, AI research, applications, safety, ethics, deep learning
 
 
@@ -98,10 +98,21 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 **URL:** https://heretic-project.org/
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses the removal of restrictions from language models, which directly pertains to NLP and AI research, particularly in the context of large language models (LLMs).
-**Key Topics:** language models, NLP, AI research, LLMs, ethics
+**Reasoning:** The article discusses the removal of restrictions from language models, which directly pertains to natural language processing (NLP) and AI research. Such changes can significantly impact the ethical considerations and safety measures in the deployment of AI systems.
+**Key Topics:** NLP, AI research, ethics, safety, language models
 
 
+
+---
+
+## Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM
+
+**URL:** https://github.com/volotat/mini-AGI/
+**Relevance Score:** 9/10
+**Reasoning:** The article discusses a dynamic continual learning model aimed at artificial general intelligence (AGI), which falls under the broader categories of AI research and machine learning.
+**Key Topics:** AI, machine learning, AGI, continual learning, neural networks
+
+Sorry for the pretentious name, I know, I know.. It just contains all the pieces I would like to see a AGI model to have, and I can&#x27;t stand the temptation. Before throwing rocks at me, please tak
 
 ---
 
@@ -109,8 +120,19 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 **URL:** https://paulbakker.io/writing/no-ai-for-writing/
 **Relevance Score:** 8/10
-**Reasoning:** The title suggests a discussion on the use of AI in writing, which directly relates to natural language processing (NLP) and the ethical considerations surrounding AI-generated content. It hints at concerns regarding the appropriateness and implications of using AI tools for creative writing.
-**Key Topics:** NLP, AI ethics, AI applications, content generation
+**Reasoning:** The article discusses the use of AI, specifically mentioning writing, which falls under the domain of natural language processing (NLP). It likely addresses the implications and debates surrounding the use of AI in creative tasks, making it relevant to AI and machine learning.
+**Key Topics:** AI, NLP, ethics, applications
+
+
+
+---
+
+## Show HN: Lossless-memory – a personal AI memory that never summarizes
+
+**URL:** https://github.com/aru-labs/lossless-memory
+**Relevance Score:** 9/10
+**Reasoning:** The title and summary indicate that the article relates to a personal AI memory system that likely involves aspects of artificial intelligence, potentially including machine learning techniques for memory management and data retrieval.
+**Key Topics:** AI, memory, machine learning, NLP
 
 
 
@@ -120,41 +142,19 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 **URL:** https://www.exfilweights.org/
 **Relevance Score:** 9/10
-**Reasoning:** The title 'Exfiltrate Your Weights' suggests a focus on the extraction or manipulation of model weights, which is a critical aspect of machine learning and deep learning frameworks. The mention of machine learning, LLMs, and neural networks in the summary indicates that the content relates directly to AI technologies and their implications.
-**Key Topics:** ML, LLMs, neural networks, deep learning, AI research
+**Reasoning:** The title 'Exfiltrate Your Weights' suggests a focus on the security or vulnerability aspects of machine learning models and neural networks, which are key components of AI research. Exfiltrating weights can relate to how model parameters are exposed or compromised, making it highly relevant to discussions around AI safety and ethics.
+**Key Topics:** ML, neural networks, AI research, safety, ethics
 
 
 
 ---
 
-## I am often wrong
+## macOS 27: Workaround to avoid downloading AI models and save storage
 
-**URL:** https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html
-**Relevance Score:** 7/10
-**Reasoning:** The title and summary suggest a discussion that could relate to AI's limitations, particularly in the context of machine learning models and their accuracy.
-**Key Topics:** AI, machine learning, accuracy, limitations
-
-
-
----
-
-## Why do we need human mathematicians anymore?
-
-**URL:** https://terrytao.wordpress.com/2026/09/19/why-do-we-need-human-mathematicians-anymore/
-**Relevance Score:** 7/10
-**Reasoning:** The article discusses the role of human mathematicians, which is relevant to AI and machine learning as mathematics is foundational to algorithms, models, and the theoretical framework underlying these technologies.
-**Key Topics:** AI, mathematics, machine learning, neural networks, ethics
-
-
-
----
-
-## Apple iPhone 18 Pro Camera test
-
-**URL:** https://www.dxomark.com/apple-iphone-18-pro-camera-test/
-**Relevance Score:** 7/10
-**Reasoning:** The article discusses the camera capabilities of the iPhone 18 Pro, which likely involves aspects of computer vision, a subfield of AI and machine learning that focuses on how computers can gain understanding from digital images and videos.
-**Key Topics:** computer vision, AI, machine learning, image processing
+**URL:** https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/
+**Relevance Score:** 8/10
+**Reasoning:** The article discusses a workaround for macOS that allows users to avoid downloading AI models, which directly relates to the storage and management of machine learning models, an important aspect of AI deployment.
+**Key Topics:** AI models, storage, macOS, machine learning
 
 
 
@@ -164,32 +164,10 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 **URL:** https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/
 **Relevance Score:** 9/10
-**Reasoning:** The article focuses on the M5 Ultra Mac Studio, specifically mentioning its capabilities for local AI agents, which implies relevance to AI and machine learning technologies. It suggests that the hardware is optimized for applications related to AI, potentially involving machine learning tasks.
-**Key Topics:** AI, machine learning, hardware for AI, local AI agents, performance
+**Reasoning:** The article discusses the M5 Ultra Mac Studio, highlighting its capabilities for running local AI agents, which directly relates to machine learning and artificial intelligence applications.
+**Key Topics:** AI, local AI agents, machine learning, hardware for AI, performance
 
-Points: 6
-
----
-
-## Ask HN: Is it impossible to disable Siri on macOS 27?
-
-**URL:** https://news.ycombinator.com/item?id=49786609
-**Relevance Score:** 6/10
-**Reasoning:** The article discusses disabling Siri, which is an AI-based virtual assistant that relies on machine learning for speech recognition and natural language processing. This directly relates to the applications of AI.
-**Key Topics:** AI, machine learning, natural language processing, virtual assistants
-
-I disabled Siri in the Settings app, and then further disabled Siri and its extensions in Settings > Screen Time.Next, I disabled all Siri-related and Apple Intelligence-related services as per https:
-
----
-
-## Show HN: Lossless-memory – a personal AI memory that never summarizes
-
-**URL:** https://github.com/aru-labs/lossless-memory
-**Relevance Score:** 8/10
-**Reasoning:** The article discusses a personal AI memory system, which implies the use of AI technologies to support memory functions without summarization. This concept likely involves machine learning principles, particularly in understanding and managing data without losing relevant details.
-**Key Topics:** AI, machine learning, NLP, applications
-
-Points: 17
+Points: 22
 
 ---
 
@@ -197,21 +175,21 @@ Points: 17
 
 **URL:** https://zuckoff.app/
 **Relevance Score:** 8/10
-**Reasoning:** The title suggests that the technology involves identifying the presence of a camera, which typically falls under computer vision and AI applications. This indicates relevance to machine learning.
-**Key Topics:** computer vision, AI applications, machine learning
+**Reasoning:** The title suggests a focus on technology that recognizes the presence of a camera, which likely involves computer vision and possibly machine learning techniques for image recognition and object detection.
+**Key Topics:** computer vision, machine learning, AI applications
 
-Points: 515
+Points: 528
 
 ---
 
 ## ZuckOff Is a Free App That Sees Meta Glasses Before They See You
 
 **URL:** https://www.wired.me/story/meta-smart-glasses-detector-app-zuckoff
-**Relevance Score:** 7/10
-**Reasoning:** The article discusses an app that utilizes computer vision technology to interact with Meta's augmented reality glasses, which implies the use of AI and machine learning techniques to process visual information.
+**Relevance Score:** 6/10
+**Reasoning:** The article discusses an application related to Meta Glasses, which may involve computer vision technology to perceive the environment. This suggests a connection to AI, particularly in how it relates to augmented reality and real-time processing of visual information.
 **Key Topics:** computer vision, AI applications, augmented reality
 
-Points: 256
+Points: 265
 
 ---
 
@@ -219,10 +197,10 @@ Points: 256
 
 **URL:** https://paulbakker.io/writing/no-ai-for-writing/
 **Relevance Score:** 8/10
-**Reasoning:** The title suggests a discourse on the use of AI in writing, which relates to concerns about the application of machine learning and natural language processing (NLP) technologies. It likely addresses ethical considerations in AI's role in content generation.
-**Key Topics:** AI, NLP, ethics, applications
+**Reasoning:** The title suggests a critical stance on the use of AI for writing, implying a discussion about the ethical implications and limitations of AI-generated content, which falls under the realm of AI ethics and applications in natural language processing (NLP).
+**Key Topics:** AI ethics, NLP, AI applications, machine learning
 
-Points: 14
+Points: 23
 
 ---
 
@@ -230,10 +208,10 @@ Points: 14
 
 **URL:** https://github.com/jaredpalmer/kev/tree/main
 **Relevance Score:** 8/10
-**Reasoning:** The article discusses decision models built on top of Qwen3.5, which implies a focus on machine learning frameworks or architectures. This is highly relevant to AI and ML as it relates to the development of models and potentially enhances our understanding of decision-making processes in AI.
+**Reasoning:** The article discusses a family of decision models built on Qwen3.5, which likely relates to machine learning and possibly large language models (LLMs). Decision models are a significant aspect of AI and ML research and applications.
 **Key Topics:** decision models, Qwen3.5, machine learning, AI research
 
-Points: 227
+Points: 234
 
 ---
 
@@ -241,7 +219,7 @@ Points: 227
 
 **URL:** https://github.com/volotat/mini-AGI/
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses a continual learning model that aims toward artificial general intelligence (AGI), which is a significant subject within AI and machine learning research.
+**Reasoning:** The article discusses a model that references AGI (Artificial General Intelligence) and features elements related to continual learning, which falls under the domain of AI and machine learning research.
 **Key Topics:** AGI, continual learning, machine learning, AI research
 
 Sorry for the pretentious name, I know, I know.. It just contains all the pieces I would like to see a AGI model to have, and I can't stand the temptation. Before throwing rocks at me, please take a g
@@ -252,21 +230,10 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 **URL:** https://heretic-project.org/
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses the removal of restrictions from language models, which directly relates to large language models (LLMs) and AI research, particularly in the context of natural language processing (NLP) and the implications for ethics and safety in AI development.
-**Key Topics:** language models, AI research, NLP, ethics, safety
+**Reasoning:** The article discusses the removal of restrictions from language models, which directly relates to machine learning and natural language processing (NLP) as it involves the functioning and ethical considerations of AI systems. The mention of language models (which are a type of AI) indicates significant relevance.
+**Key Topics:** language models, machine learning, NLP, AI research, ethics
 
-Points: 122
-
----
-
-## AX – Google’s Open Agentic Orchestrator
-
-**URL:** https://agentexecutor.io
-**Relevance Score:** 9/10
-**Reasoning:** The article discusses Google's Open Agentic Orchestrator, which likely involves advanced AI methods such as machine learning, neural networks, and possibly applications in NLP or LLMs.
-**Key Topics:** AI, ML, NLP, LLMs, neural networks
-
-Points: 567
+Points: 129
 
 ---
 
@@ -274,10 +241,10 @@ Points: 567
 
 **URL:** https://github.com/BuilderIO/agent-native
 **Relevance Score:** 7/10
-**Reasoning:** The article discusses a framework for building agentic apps, which likely involves machine learning techniques, particularly in the context of creating autonomous or semi-autonomous agents that can perform tasks intelligently. This suggests potential applications in AI development.
-**Key Topics:** agentic apps, AI applications, machine learning, autonomous agents
+**Reasoning:** The article discusses a framework for building 'agentic apps,' which likely involves AI concepts, especially in the context of creating intelligent applications that could utilize machine learning or other AI techniques.
+**Key Topics:** agentic apps, AI applications, framework
 
-A framework for building agentic apps (stars: 5,662)
+A framework for building agentic apps (stars: 5,668)
 
 ---
 
@@ -285,21 +252,21 @@ A framework for building agentic apps (stars: 5,662)
 
 **URL:** https://github.com/trycua/cua
 **Relevance Score:** 7/10
-**Reasoning:** The article discusses open-source drivers and benchmarks that could be used for training and evaluation in various computing applications, which is relevant to machine learning and AI development.
-**Key Topics:** open-source, benchmarks, training, evaluation, data generation
+**Reasoning:** The article discusses open-source drivers and tools that could be used for training and evaluation in AI and machine learning contexts, which makes it relevant to these fields.
+**Key Topics:** open-source, training, evaluation, data generation, machine learning
 
-Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation. (stars: 25,533)
+Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation. (stars: 25,538)
 
 ---
 
 ## akitaonrails/ai-memory
 
 **URL:** https://github.com/akitaonrails/ai-memory
-**Relevance Score:** 7/10
-**Reasoning:** The article discusses a solution for long-term memory in agent coding, which relates to the development of AI agents and their ability to manage information over time, a relevant topic in AI and machine learning.
-**Key Topics:** AI agents, long-term memory, agent coding, AI applications
+**Relevance Score:** 8/10
+**Reasoning:** The article discusses a solution related to long-term memory for agent coding, which implies an application of AI techniques for enhancing interactions and continuity between different agents. This is pertinent to machine learning applications and AI development.
+**Key Topics:** AI, machine learning, agent coding, long-term memory, applications
 
-Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors (stars: 7,480)
+Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors (stars: 7,486)
 
 ---
 
@@ -307,10 +274,10 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 **URL:** https://github.com/anthropics/financial-services
 **Relevance Score:** 9/10
-**Reasoning:** The title and summary mention key areas related to AI and machine learning, including ML, LLMs, and AI applications, which indicates a strong relevance to the field.
-**Key Topics:** ML, LLMs, AI research, applications, neural networks, NLP
+**Reasoning:** The title mentions 'anthropics/financial-services,' which suggests a connection to AI applications within the financial sector, likely involving machine learning techniques. Given the mention of various relevant areas like ML and AI in the summary, this article is directly tied to AI and machine learning.
+**Key Topics:** financial services, machine learning, AI applications, deep learning
 
-(stars: 35,662)
+(stars: 35,666)
 
 ---
 
@@ -318,10 +285,10 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 **URL:** https://github.com/zhouxiaoka/autoclip
 **Relevance Score:** 9/10
-**Reasoning:** The article discusses AutoClip, which is an AI-powered tool for video clipping and highlight generation. This involves applications of AI, likely incorporating elements of machine learning and possibly computer vision techniques.
-**Key Topics:** AI, video processing, machine learning, computer vision, automation
+**Reasoning:** The article discusses AutoClip, an AI-powered tool for video clipping and highlight generation, indicating that it utilizes artificial intelligence techniques, likely involving machine learning and computer vision.
+**Key Topics:** AI, machine learning, computer vision, video processing
 
-AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 (stars: 8,061)
+AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 (stars: 8,063)
 
 ---
 
@@ -329,20 +296,20 @@ AutoClip : AI-powered video clipping and highlight generation · 一款智能高
 
 **URL:** https://github.com/Crosstalk-Solutions/project-nomad
 **Relevance Score:** 7/10
-**Reasoning:** The project involves local AI capabilities, which indicates a focus on artificial intelligence. Although the summary does not provide explicit details about machine learning techniques, the mention of 'optional local AI' suggests a connection to AI applications.
-**Key Topics:** AI, offline AI, knowledge server, education technology
+**Reasoning:** The article discusses Project NOMAD, which includes the option for 'local AI' in an offline knowledge and education server. This suggests a relation to AI technologies and their applications, particularly in providing accessible education using AI capabilities.
+**Key Topics:** AI, offline AI, education, knowledge management
 
-Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required. (stars: 37,649)
+Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required. (stars: 37,653)
 
 ---
 
 ## yynxxxxx/Codex-X
 
 **URL:** https://github.com/yynxxxxx/Codex-X
-**Relevance Score:** 8/10
-**Reasoning:** The article discusses OpenAI Codex, which is directly related to AI and machine learning as it involves a management tool for Codex, an AI model that uses NLP techniques for code generation. This indicates a strong relevance to AI applications.
-**Key Topics:** AI, OpenAI Codex, NLP, machine learning, applications
+**Relevance Score:** 9/10
+**Reasoning:** The article discusses OpenAI Codex, which is directly related to AI and machine learning as it involves natural language processing (NLP) and provides tools for managing AI models and interactions.
+**Key Topics:** AI, machine learning, OpenAI Codex, NLP, API management
 
-OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。 (stars: 3,617)
+OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。 (stars: 3,620)
 
 ---

@@ -1,9 +1,22 @@
 # News Articles
 
-**Generated:** 2026-09-21 20:06:17
+**Generated:** 2026-09-21 20:20:35
 
 **Total Articles:** 20
 
+---
+
+## Ars Technica's Mac Mini review: The new M6 impresses but the price hike is rough
+
+**Source:** rss  
+**URL:** https://arstechnica.com/gadgets/2026/09/apple-m6-mac-mini-review-300-price-hike-spoils-a-nice-upgrade/  
+**Published:** 2026-09-21 14:11  
+**Score:** 0
+
+Article URL: https://arstechnica.com/gadgets/2026/09/apple-m6-mac-mini-review-300-price-hike-spoils-a-nice-upgrade/
+Comments URL: https://news.ycombinator.com/item?id=49787548
+Points: 4
+# Comments: 0
 ---
 
 ## Uber arbitration award over Emily Normandin-Parker's death
@@ -15,8 +28,8 @@
 
 Article URL: https://consumerrights.wiki/w/Uber_arbitration_award_over_Emily_Normandin-Parker%27s_death
 Comments URL: https://news.ycombinator.com/item?id=49787523
-Points: 14
-# Comments: 0
+Points: 31
+# Comments: 6
 ---
 
 ## What Sun Got Wrong
@@ -28,8 +41,8 @@ Points: 14
 
 Article URL: https://bcantrill.dtrace.org/2026/09/20/what-sun-got-wrong/
 Comments URL: https://news.ycombinator.com/item?id=49787436
-Points: 20
-# Comments: 3
+Points: 45
+# Comments: 11
 ---
 
 ## M5 Ultra Mac Studio Review: The Dream Mac for Local AI Agents
@@ -41,8 +54,21 @@ Points: 20
 
 Article URL: https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/
 Comments URL: https://news.ycombinator.com/item?id=49787313
-Points: 6
-# Comments: 0
+Points: 22
+# Comments: 3
+---
+
+## We Write Code by Hand
+
+**Source:** rss  
+**URL:** https://handcraftedcode.org/  
+**Published:** 2026-09-21 13:28  
+**Score:** 0
+
+Article URL: https://handcraftedcode.org/
+Comments URL: https://news.ycombinator.com/item?id=49787039
+Points: 7
+# Comments: 2
 ---
 
 ## Raspberry Pi blocks changing RAM chips
@@ -54,8 +80,8 @@ Points: 6
 
 Article URL: https://forums.raspberrypi.com/viewtopic.php?p=2380887#p2380888
 Comments URL: https://news.ycombinator.com/item?id=49786689
-Points: 82
-# Comments: 62
+Points: 85
+# Comments: 72
 ---
 
 ## Ask HN: Is it impossible to disable Siri on macOS 27?
@@ -68,19 +94,6 @@ Points: 82
 I disabled Siri in the Settings app, and then further disabled Siri and its extensions in Settings > Screen Time.Next, I disabled all Siri-related and Apple Intelligence-related services as per https:
 ---
 
-## Show HN: Lossless-memory – a personal AI memory that never summarizes
-
-**Source:** rss  
-**URL:** https://github.com/aru-labs/lossless-memory  
-**Published:** 2026-09-21 12:28  
-**Score:** 0
-
-Article URL: https://github.com/aru-labs/lossless-memory
-Comments URL: https://news.ycombinator.com/item?id=49786419
-Points: 17
-# Comments: 7
----
-
 ## Show HN: SQLBraid – Write SQL directly in TypeScript without a query-builder DSL
 
 **Source:** rss  
@@ -90,8 +103,8 @@ Points: 17
 
 Article URL: https://github.com/Clickin/SQLBraid
 Comments URL: https://news.ycombinator.com/item?id=49786401
-Points: 4
-# Comments: 0
+Points: 5
+# Comments: 1
 ---
 
 ## ZuckOff Know when a camera is in the room
@@ -103,8 +116,8 @@ Points: 4
 
 Article URL: https://zuckoff.app/
 Comments URL: https://news.ycombinator.com/item?id=49785429
-Points: 515
-# Comments: 216
+Points: 528
+# Comments: 227
 ---
 
 ## ZuckOff Is a Free App That Sees Meta Glasses Before They See You
@@ -116,8 +129,8 @@ Points: 515
 
 Article URL: https://www.wired.me/story/meta-smart-glasses-detector-app-zuckoff
 Comments URL: https://news.ycombinator.com/item?id=49785397
-Points: 256
-# Comments: 32
+Points: 265
+# Comments: 33
 ---
 
 ## Don't Use AI to Write
@@ -129,8 +142,8 @@ Points: 256
 
 Article URL: https://paulbakker.io/writing/no-ai-for-writing/
 Comments URL: https://news.ycombinator.com/item?id=49784816
-Points: 14
-# Comments: 6
+Points: 23
+# Comments: 8
 ---
 
 ## Jev-Leftpad
@@ -142,8 +155,8 @@ Points: 14
 
 Article URL: https://github.com/f/jev-leftpad
 Comments URL: https://news.ycombinator.com/item?id=49784706
-Points: 168
-# Comments: 64
+Points: 174
+# Comments: 65
 ---
 
 ## Disney+: New user agreement allows ads before movies in all subscriptions
@@ -155,8 +168,8 @@ Points: 168
 
 Article URL: https://consumerrights.wiki/w/Disney%2B_ad_policy_change
 Comments URL: https://news.ycombinator.com/item?id=49784336
-Points: 273
-# Comments: 189
+Points: 299
+# Comments: 200
 ---
 
 ## Kev: Tiny Jev-like family of decision models built on top of Qwen3.5
@@ -168,8 +181,8 @@ Points: 273
 
 Article URL: https://github.com/jaredpalmer/kev/tree/main
 Comments URL: https://news.ycombinator.com/item?id=49783999
-Points: 227
-# Comments: 97
+Points: 234
+# Comments: 101
 ---
 
 ## Elektron Machinedrum in the Browser
@@ -181,7 +194,7 @@ Points: 227
 
 Article URL: https://machinedrum-study.pages.dev/
 Comments URL: https://news.ycombinator.com/item?id=49783568
-Points: 31
+Points: 32
 # Comments: 7
 ---
 
@@ -194,7 +207,7 @@ Points: 31
 
 Article URL: http://gameshelf.jmac.org/2008/11/13/GrimPuzzleDoc_small.pdf
 Comments URL: https://news.ycombinator.com/item?id=49783495
-Points: 275
+Points: 276
 # Comments: 62
 ---
 
@@ -217,8 +230,8 @@ Sorry for the pretentious name, I know, I know.. It just contains all the pieces
 
 Article URL: https://heretic-project.org/
 Comments URL: https://news.ycombinator.com/item?id=49783101
-Points: 122
-# Comments: 56
+Points: 129
+# Comments: 58
 ---
 
 ## Amiga Unix, Again
@@ -230,7 +243,7 @@ Points: 122
 
 Article URL: https://amigaux.org/
 Comments URL: https://news.ycombinator.com/item?id=49781436
-Points: 126
+Points: 127
 # Comments: 51
 ---
 
@@ -243,18 +256,5 @@ Points: 126
 
 Article URL: https://libroot.org/posts/what-happened-to-the-snowden-archive
 Comments URL: https://news.ycombinator.com/item?id=49780820
-Points: 553
-# Comments: 385
----
-
-## AX – Google’s Open Agentic Orchestrator
-
-**Source:** rss  
-**URL:** https://agentexecutor.io  
-**Published:** 2026-09-20 22:32  
-**Score:** 0
-
-Article URL: https://agentexecutor.io
-Comments URL: https://news.ycombinator.com/item?id=49780797
-Points: 567
-# Comments: 259
+Points: 559
+# Comments: 388
